@@ -1,0 +1,10 @@
+C:\Users\claud\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydantic\_internal\_fields.py:198: UserWarning: Field name "schema" in "ToolCreate" shadows an attribute in parent "BaseModel"
+  warnings.warn(
+C:\Users\claud\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydantic\_internal\_fields.py:198: UserWarning: Field name "schema" in "ToolResponse" shadows an attribute in parent "BaseModel"
+  warnings.warn(
+C:\Users\claud\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydantic\_internal\_fields.py:198: UserWarning: Field name "schema" in "ToolUpdate" shadows an attribute in parent "BaseModel"
+  warnings.warn(
+INFO:     Started server process [50764]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)

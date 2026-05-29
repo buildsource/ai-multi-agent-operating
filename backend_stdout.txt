@@ -1,0 +1,15 @@
+{"version": "0.1.0", "event": "starting_ai_multi_agent_os", "logger": "main", "level": "info", "timestamp": "2026-05-29T00:55:04.731905Z"}
+{"error": "Error 22 connecting to localhost:6379. O computador remoto recusou a conex\u00e3o de rede.", "event": "event_bus_redis_unavailable", "logger": "event_bus", "level": "warning", "timestamp": "2026-05-29T00:55:08.992199Z"}
+{"name": "web_search", "category": "web", "event": "tool_registered", "logger": "tool_registry", "level": "info", "timestamp": "2026-05-29T00:55:09.053978Z"}
+{"name": "read_file", "category": "filesystem", "event": "tool_registered", "logger": "tool_registry", "level": "info", "timestamp": "2026-05-29T00:55:09.107038Z"}
+{"name": "execute_code", "category": "code", "event": "tool_registered", "logger": "tool_registry", "level": "info", "timestamp": "2026-05-29T00:55:09.107541Z"}
+{"name": "get_current_time", "category": "utility", "event": "tool_registered", "logger": "tool_registry", "level": "info", "timestamp": "2026-05-29T00:55:09.107541Z"}
+{"name": "store_memory", "category": "memory", "event": "tool_registered", "logger": "tool_registry", "level": "info", "timestamp": "2026-05-29T00:55:09.108545Z"}
+{"name": "retrieve_memory", "category": "memory", "event": "tool_registered", "logger": "tool_registry", "level": "info", "timestamp": "2026-05-29T00:55:09.108545Z"}
+{"name": "send_webhook", "category": "web", "event": "tool_registered", "logger": "tool_registry", "level": "info", "timestamp": "2026-05-29T00:55:09.108545Z"}
+{"name": "http_request", "category": "web", "event": "tool_registered", "logger": "tool_registry", "level": "info", "timestamp": "2026-05-29T00:55:09.109588Z"}
+{"name": "rag_search", "category": "rag", "event": "tool_registered", "logger": "tool_registry", "level": "info", "timestamp": "2026-05-29T00:55:09.109871Z"}
+{"name": "create_workflow", "category": "workflow", "event": "tool_registered", "logger": "tool_registry", "level": "info", "timestamp": "2026-05-29T00:55:09.109871Z"}
+{"event": "builtin_tools_registered", "logger": "main", "level": "info", "timestamp": "2026-05-29T00:55:09.109871Z"}
+INFO:     127.0.0.1:55375 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55375 - "GET /favicon.ico HTTP/1.1" 404 Not Found
